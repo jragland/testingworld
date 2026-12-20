@@ -1,0 +1,5 @@
+[tools]
+python = "latest"
+
+[env]
+PYTHON_ENV = "development"
